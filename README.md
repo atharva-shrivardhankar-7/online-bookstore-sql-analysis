@@ -38,7 +38,7 @@ Joins, GROUP BY, HAVING, aggregate functions, subqueries, CTEs, window functions
 - `sql/01_schema_and_load.sql` : tables, CSV import and INR conversion
 - `sql/02_analysis_queries.sql` : 11 basic and 9 advanced queries
 
-- ## Query results
+## Query results
 ![Query result 1](1.%20query.png)
 ![Query result 2](2.%20query.png)
 ![Query result 3](3.%20query.png)
